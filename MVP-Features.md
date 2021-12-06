@@ -3,6 +3,8 @@ Users may access the site at https://rollformemory.herokuapp.com/
 
 ## Users and Sessions
 * New users may sign up with a username, email address, and password
+  * Upon sign-up, users are redirected to their home page
+  * The home page features an empty note that belongs to a generic notebook
 * Users may log in with either their username or email address and password
 * Users may log out
 
