@@ -13,6 +13,11 @@ id | integer | primary key
 name | string(256) |
 content | text |
 userId | integer | not null, foreign key
-
+notebookId | integer | not null, foreign key
 
 ## Notebooks
+column name | data type | details
+--- | --- | ---
+id | integer | primary key
+name | string(256) | not null
+userId | integer | not null, foreign key
