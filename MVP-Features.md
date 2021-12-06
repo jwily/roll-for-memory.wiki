@@ -10,7 +10,7 @@ Users may access the site at https://rollformemory.herokuapp.com/
 * Logged in users can create a new note through one of several buttons on-screen
 * Selecting a note `NavLink` displays the note in the primary display
 * Default `null` titles are displayed as "Untitled"
-* Default `null` content bodies display helpful message
+* Default `null` content bodies display a helpful message
   * Would like to implement templates that display on empty body
 * Changes to the title are saved when title text field is de-selected
 * Changes to the note body are saved with a button
