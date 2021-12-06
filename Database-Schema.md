@@ -1,3 +1,5 @@
+[[images/database.png]]
+
 ## Users
 column name | data type | details
 --- | --- | ---
