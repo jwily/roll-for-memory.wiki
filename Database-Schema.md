@@ -1,3 +1,5 @@
+
+
 ## Users
 column name | data type | details
 --- | --- | ---
@@ -21,5 +23,3 @@ name | string(255) |
 content | text |
 userId | integer | not null, foreign key
 notebookId | integer | not null, foreign key
-
-## Diagram
