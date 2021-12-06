@@ -23,4 +23,4 @@ Users may access the site at https://rollformemory.herokuapp.com/
 * Logged in users can create a new notebook through a button in the sidebar
 * Notebooks must be given a name at creation
 * Notes may be renamed through a button in the sidebar
-* Selecting a notebook `NavLink` displays for the user all associated notes
+* Users may delete a notebok
