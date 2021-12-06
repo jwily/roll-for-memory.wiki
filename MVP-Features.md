@@ -1,5 +1,5 @@
 ## Hosted on Heroku
-Users may access the site at https://rollformemory.herokuapp.com/
+Users may access the site @ https://rollformemory.herokuapp.com/
 
 ## Users and Sessions
 * New users may sign up with a username, email address, and password
