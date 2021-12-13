@@ -21,6 +21,9 @@
 `PUT /api/notes/:id`
 * Updates the properties of a single note given user input
 
+`DELETE /api/notes/:id`
+* Deletes a single note given user input
+
 ## Notebooks
 `POST /api/notebooks`
 * Creates a new notebook for current user
@@ -33,3 +36,6 @@
 
 `PUT /api/notebooks/:id`
 * Updates the properties of a single notebook given user input
+
+`DELETE /api/notebooks/:id`
+* Deletes a single notebook and all associated notes given user input
