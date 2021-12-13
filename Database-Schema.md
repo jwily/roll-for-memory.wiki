@@ -19,7 +19,7 @@ userId | integer | not null, foreign key
 column name | data type | details
 --- | --- | ---
 id | integer | primary key
-name | string(255) |
-content | text |
+name | string(255) | not null
+content | text | not null
 userId | integer | not null, foreign key
 notebookId | integer | not null, foreign key
